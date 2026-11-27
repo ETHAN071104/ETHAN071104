@@ -18,23 +18,17 @@ Collaborative travel planning for groups — realtime preference aggregation, pl
 ### [Agentbook](https://github.com/ETHAN071104/agentbook)
 Adaptive learning workspace with grounded retrieval, vector search, learner memory, workspace isolation, and controlled agent actions that require explicit confirmation.
 
-### [Relay](https://github.com/ETHAN071104/webmcp-business-platform)
-Multi-tenant service-business platform with database-level booking integrity, capability-based architecture, authorization boundaries, and agent-accessible WebMCP tools.
-
 ### [PROJECT ORIGIN](https://github.com/ETHAN071104/PROJECT-ORIGIN)
 Complete browser-based educational RPG demonstrating frontend architecture, state management, persistence, bilingual content, PWA behavior, and automated testing.
-
-### [Visual Vocabulary](https://github.com/ETHAN071104/visual-vocabulary)
-Local-first browser ML application using ONNX Runtime Web, Web Workers, editable segmentation masks, and IndexedDB.
 
 ### [HepatoPlan](https://github.com/ETHAN071104/HepatoPlan)
 Hackathon project — interactive 3D liver model: "See beyond 2D, plan with 3D".
 
-### [GT Planet Auto Parts](https://github.com/ETHAN071104/GTPlanet)
-Solo client business website — built and deployed 2026.
+### [GT Planet Auto Parts](https://gt-planet.vercel.app) — [case study](https://ethanlimyikhern.vercel.app/)
+Solo client business website — built and deployed 2026 (code private).
 
-### [IEEE Computer Society UM](https://github.com/ETHAN071104/IEEE)
-Official society website for the IEEE Computer Society Universiti Malaya Student Branch — ongoing development.
+### [IEEE Computer Society UM](https://ieeeproject-ten.vercel.app) — [case study](https://ethanlimyikhern.vercel.app/)
+Official society website for the IEEE Computer Society Universiti Malaya Student Branch — ongoing development (code private).
 
 ## Interests
 
